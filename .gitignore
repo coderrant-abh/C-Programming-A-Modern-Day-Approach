@@ -1,0 +1,7 @@
+# Ignore standard compiled extensions
+*.out
+*.exe
+*.o
+*.a
+*.so
+*a.out
