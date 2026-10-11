@@ -2,10 +2,7 @@
 
 #include <stdio.h>
 
-double average (double a, double b)
-{
-    return (a + b) / 2;
-}
+double average (double a, double b); /* Funcion Decleration */
 
 int main(void) 
 {
@@ -19,4 +16,9 @@ int main(void)
     printf("Average of %g and %g: %g\n", z, x, average(z, x));
 
     return 0;
+}
+
+double average (double a, double b) /* Funcion Definition */
+{
+    return (a + b) / 2;
 }
