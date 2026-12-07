@@ -1,9 +1,10 @@
+/* Check numbers for repeated digits */
 #include <stdbool.h> /* C99 only */
 #include <stdio.h>
 
 int main(void)
 {
-    bool digit_seen[10] = {false};
+    bool digit_seen[10] = {false}; // for digits 0-9
     int digit;
     long n;
     
