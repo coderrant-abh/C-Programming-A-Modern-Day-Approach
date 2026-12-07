@@ -21,9 +21,18 @@ int main(void)
     }
     
     if (n > 0)
-        printf("Repeated digit\n");
+        printf("\nRepeated digit\n");
     else
-        printf("No repeated digit\n");
+        printf("\nNo repeated digit\n");
     
     return 0;
 }
+
+/**********************************************************************************************
+*  This program uses 'bool , true & false', which are defined in C99's <stdbool.h> header.
+*  If your compiler doesn't support this header, you'll need to define these names yourself.
+*   
+*                            #define true 1;
+*                            #define false 0;
+*                            typedef int bool;
+***********************************************************************************************/
