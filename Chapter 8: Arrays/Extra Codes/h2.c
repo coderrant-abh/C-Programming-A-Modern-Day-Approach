@@ -4,7 +4,8 @@
 #define SIZE ((int) (sizeof(a) / sizeof(a[0])))
 
 int main(void) {
-    int a[10], i = 0;
+    int i = 0, a[] = {10, 20, 30, 40, 50, 60}; // Output = 6;
+    
     printf("%zu\n", sizeof(a) / sizeof(a[0]));
     // Use %zu when printing the result of sizeof(), instead of %ld.
 
