@@ -19,8 +19,8 @@ int main(void) {
     printf("Enter %d numbers: ", n);
     for (i = 0; i < n; i++)
         scanf("%d", &a[i]);
-
-    printf("In reverse order:");
+    
+    printf("\nIn reverse order:");
     for (i = n - 1; i >= 0; i--)
         printf(" %d", a[i]);
     
