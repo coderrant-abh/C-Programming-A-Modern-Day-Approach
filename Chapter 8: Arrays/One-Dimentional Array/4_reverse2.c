@@ -8,6 +8,13 @@ int main(void) {
     scanf("%d", &n);
 
     int a[n];  // C99 only - length of array depends on n
+    /* Like other arrays, VLAs (variable-length array) can be multidimentional.
+    
+                                int c[m][n];                         
+    
+    Variable-length arrays are most often seeen in functions other than main().
+    One big advantage of a VLA that belongs to a function f is that it can have
+    a different lenght each time f is called.                                */
 
     printf("Enter %d numbers: ", n);
     for (i = 0; i < n; i++)
