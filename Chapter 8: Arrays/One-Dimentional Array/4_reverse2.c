@@ -12,9 +12,9 @@ int main(void) {
     
                                 int c[m][n];                         
     
-    Variable-length arrays are most often seeen in functions other than main().
+    Variable-length arrays are most often seen in functions other than main().
     One big advantage of a VLA that belongs to a function f is that it can have
-    a different lenght each time f is called.                                */
+    a different length each time f is called.                                */
 
     printf("Enter %d numbers: ", n);
     for (i = 0; i < n; i++)
